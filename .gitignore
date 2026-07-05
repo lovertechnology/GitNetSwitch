@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+
+# Build output
+out/
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Vite cache
+.vite/
+
+# Electron rebuild cache
+.electron/
+
+# 损坏的配置备份（运行时生成）
+*.corrupt-*
+
+# 临时诊断脚本
+_*-diag.*
+_*.cjs
+_*.tmp.*
+
+# Application icon source files (keep .ico, exclude raw)
+resources/*.psd
+resources/*.sketch
+resources/*.svg.orig

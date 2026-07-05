@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "composite": true,
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "target": "ES2022",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "allowSyntheticDefaultImports": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "types": ["node", "electron-vite/node"],
+    "baseUrl": ".",
+    "paths": { "@main/*": ["electron/main/*"] }
+  },
+  "include": ["electron/**/*", "electron.vite.config.ts", "vitest.config.ts"]
+}
