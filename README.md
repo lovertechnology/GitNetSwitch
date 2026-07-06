@@ -12,6 +12,32 @@
 - **git 用户信息编辑** — 可视化修改 `user.name` / `user.email`
 - **Token 类型识别** — 自动识别 OAuth Token (`gho_`) / Classic PAT (`ghp_`) / Fine-grained PAT (`github_pat_`)
 
+## 界面预览
+
+### 1. 仪表盘 — 状态总览
+
+![Dashboard](intruduce/1.png)
+
+实时展示 git 全局代理状态、`user.name` / `user.email`、代理标签数。支持一键重置代理、快速跳转诊断。
+
+### 2. 代理标签管理 — 多代理切换
+
+![ProxyList](intruduce/2.png)
+
+保存多个代理配置（标签名 + 代理地址），点击即可切换激活代理，支持新增、编辑、删除。
+
+### 3. 账户凭据管理 — Windows 凭据
+
+![Account](intruduce/3.png)
+
+读取 Windows 凭据管理器中 `git:https://{host}` 的凭据，自动识别 Token 类型（OAuth / Classic PAT / Fine-grained PAT），支持显示密码（10 秒后自动隐藏）。
+
+### 4. GitHub 连通性诊断
+
+![Diagnose](intruduce/4.png)
+
+对比直连与代理两种模式访问 github.com，检测 push/pull 能力，定位网络问题。
+
 ## 技术栈
 
 | 层 | 技术 |

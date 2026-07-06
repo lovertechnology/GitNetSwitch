@@ -6,6 +6,11 @@ directories:
 files:
   - 'out/**/*'
   - 'package.json'
+publish:
+  provider: github
+  owner: lovertechnology
+  repo: GitNetSwitch
+  releaseType: release
 win:
   target:
     - target: nsis

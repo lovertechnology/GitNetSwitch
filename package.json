@@ -14,12 +14,11 @@
     "typecheck": "npm run typecheck:node && npm run typecheck:web",
     "test": "vitest run",
     "test:watch": "vitest",
-    "rebuild": "electron-rebuild -m . -w keytar",
-    "postinstall": "electron-rebuild -m . -w keytar -f",
-    "build:win": "electron-vite build && electron-builder --win --config electron-builder.yml"
+    "rebuild": "electron-builder install-app-deps",
+    "postinstall": "electron-builder install-app-deps",
+    "build:win": "electron-vite build && electron-builder --win --publish always --config electron-builder.yml"
   },
   "dependencies": {
-    "electron": "^28.3.3",
     "https-proxy-agent": "^7.0.0",
     "keytar": "^7.9.0",
     "pinia": "^2.1.0",
@@ -31,6 +30,7 @@
     "@types/node": "^20.0.0",
     "@vitejs/plugin-vue": "^5.0.0",
     "@vue/test-utils": "^2.4.0",
+    "electron": "^28.3.3",
     "electron-builder": "^24.6.0",
     "electron-vite": "^2.0.0",
     "typescript": "^5.3.0",
